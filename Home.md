@@ -1,6 +1,6 @@
 # Home of Tada #
 
-* Problems with current KLP
-* Features
-* Data Model
-* Milestones
+* [Problems with current KLP MIS](https://github.com/klpdotorg/tada/wiki/Problems-with-KLP-MIS)
+* [Features](https://github.com/klpdotorg/tada/wiki/Features)
+* [Data Model](https://github.com/klpdotorg/tada/wiki/Data-Model)
+* [Milestones](https://github.com/klpdotorg/tada/wiki/Milestones)
