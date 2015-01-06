@@ -1,4 +1,5 @@
-# Home of Tada #
+# Contents
+------------------
 
 * [Problems with current KLP MIS](https://github.com/klpdotorg/tada/wiki/Problems-with-KLP-MIS)
 * [Features](https://github.com/klpdotorg/tada/wiki/Features)
