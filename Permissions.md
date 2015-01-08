@@ -1,17 +1,16 @@
-== Entities ==
+## Entities
 * Schools
     * Preschools
     * Schools
 * Students
 * Boundary
 * Assessments
-
-== Roles ==
+## Roles
 * Superuser
 * Admin
 * DEE (Data Entry Executive / Manager)
 * DEO (Data Entry Operator)
 
-== Permissions for each entity ==
+## Permissions for each entity
 * Read
 * Write (assumes edit and delete capability)
