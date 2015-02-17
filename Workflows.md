@@ -53,7 +53,7 @@
             - Enter Answers
           - Add Student (automatically mapped to Class / Programme / Assessment Hierarchy)
 
-## Add Root Boundary
+## Add Root Boundary For School
   - District
     - Add Block
     - Edit District
@@ -68,3 +68,16 @@
     - Delete Cluster
 
 
+## Add Root Boundary For Preschool
+  - District
+    - Add Project
+    - Edit District
+    - Delete District
+  - Project
+    - Add Circle
+    - Edit Project
+    - Delete Project
+  - Circle
+    - Add Institution
+    - Edit Circle
+    - Delete Circle
