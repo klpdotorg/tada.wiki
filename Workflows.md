@@ -43,3 +43,12 @@
          - Question
          - Type -> Marks [Max|Min] or Grade [Alpha]
          - Order
+
+## Filter By Programme
+  - Select Primary / Preschool
+    - Select Programme
+      - Select Hierarchy
+        - Select School / Class
+          - Students
+            - Enter Answers
+          - Add Student (automatically mapped to Class / Programme / Assessment Hierarchy)
