@@ -95,3 +95,18 @@
     - AdminGroup
     - DEE (Data Entry Executive)
     - DEO (Data Entry Operator)
+
+## Give Permissions
+  - District
+  - Block
+  - Cluster 
+  - Primary School
+  - Project
+  - Circle
+  - PreSchool
+  - Assessment
+
+## List Users
+
+## Notes
+  - There is a is_deleted Flag flag for all entities
