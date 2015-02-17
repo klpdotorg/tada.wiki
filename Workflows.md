@@ -81,3 +81,8 @@
     - Add Institution
     - Edit Circle
     - Delete Circle
+
+## In Institution (Addition of Foreign Keys)
+  - Add Language 
+  - Category of School
+  - Management
