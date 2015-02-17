@@ -52,3 +52,19 @@
           - Students
             - Enter Answers
           - Add Student (automatically mapped to Class / Programme / Assessment Hierarchy)
+
+## Add Root Boundary
+  - District
+    - Add Block
+    - Edit District
+    - Delete District
+  - Block
+    - Add Cluster
+    - Edit Block
+    - Delete Block
+  - Cluster
+    - Add Institution
+    - Edit Cluster
+    - Delete Cluster
+
+
