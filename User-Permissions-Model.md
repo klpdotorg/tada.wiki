@@ -1,0 +1,26 @@
+## Users (Individual Users)
+
+## Entities (to which Permissions can be assigned)
+  - If you have permission to a higher level of hierarchy then you can get permissions to the lower levels automatically as seen in the Hierarchies below
+     - District -> Block -> Cluster -> Primary Schools
+     - District -> Project -> Circle -> Preschools
+  - If you have access to the schools then you have access to all the permissions to all the Students and Teachers of the Schools
+     - Schools -> Teachers
+     - Schools -> Students
+  - Schools -> Assessments
+  - Schools -> Class (StudentGroups)
+  - Assessments have Questions and Answers
+    - Assessments -> Questions (only Admin can have these)
+    - Assessments -> Answers (Admin, DEE, DEO can be given permissions to add answers)
+
+## Roles
+  - Superuser (God Mode)
+  - Admin (Need to define the difference between admin and Superuser)
+  - DEE (Data Entry Executive)
+  - DEO (Data Entry Operator)
+
+## Permissions
+  - Add
+  - Delete
+  - Edit
+  - View
