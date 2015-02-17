@@ -86,3 +86,12 @@
   - Add Language 
   - Category of School
   - Management
+
+## Create Users (Only Superuser can do this)
+  - Username
+  - Password
+  - Role
+    - Superuser (not seen in the UI)
+    - AdminGroup
+    - DEE (Data Entry Executive)
+    - DEO (Data Entry Operator)
