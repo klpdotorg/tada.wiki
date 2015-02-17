@@ -26,3 +26,20 @@
    - Map Student to a Center (Age Group)
    - Edit Student
    - Delete Student
+
+## Programme
+ - Select Primary Schools
+   - Add Programme
+     - Fields -> Start Date, End Date, Name, Description
+     - Add Assessment
+       - Fields -> Start Date, End Date, Name, Assessment Type [Student | Student Group | Institution], Double Entry Check, Flexi-Assessment
+     - Edit Programme
+     - Delete Programme
+   - Go to Assessment
+     - Edit Assessment
+     - Delete Assessment
+     - Copy (& Rename) Assessment
+     - Add Questions to Assessment
+         - Question
+         - Type -> Marks [Max|Min] or Grade [Alpha]
+         - Order
