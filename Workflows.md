@@ -14,3 +14,11 @@
      - Edit Students
      - Delete Students
 
+## Select Preschools
+ - Click on District -> Project -> Circle -> Preschool -> Class or Center (Age groups)
+   - Add Center
+   - Edit Anganwadi
+   - Delete Anganwadi
+   - Add Teacher
+   - View Teacher
+ - Notes - Center is based on agegroup (2-4, 4-6)
