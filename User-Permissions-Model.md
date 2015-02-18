@@ -14,9 +14,9 @@
     - Assessments -> Answers (Admin, DEE, DEO can be given permissions to add answers)
 
 ## Roles
-  - Admin (Need to define the difference between admin and Superuser)
-  - DEE (Data Entry Executive)
-  - DEO (Data Entry Operator)
+  - Admin [All Perms everywhere, can create users, Can add questions to assessments]
+  - DEE (Data Entry Executive) [Can assign permissions to those entities below his hierarchy]
+  - DEO (Data Entry Operator) [Can only modify/add/delete objects to which he does not have permissions]
 
 ## Permissions
   - Add
