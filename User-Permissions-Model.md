@@ -7,14 +7,13 @@
   - If you have access to the schools then you have access to all the permissions to all the Students and Teachers of the Schools
      - Schools -> Teachers
      - Schools -> Students
-  - Schools -> Assessments
+     - Schools -> Assessments
   - Schools -> Class (StudentGroups)
   - Assessments have Questions and Answers
     - Assessments -> Questions (only Admin can have these)
     - Assessments -> Answers (Admin, DEE, DEO can be given permissions to add answers)
 
 ## Roles
-  - Superuser (God Mode)
   - Admin (Need to define the difference between admin and Superuser)
   - DEE (Data Entry Executive)
   - DEO (Data Entry Operator)
@@ -24,3 +23,7 @@
   - Delete
   - Edit
   - View
+  - Assign Permissions
+
+## Notes
+The difference between a DEE and DEO is that a DEE can assign permissions to the hierarchy to those below his level. A DEO can never assign permissions. A DEO can only add/modify/delete an object to which he has permissions.
