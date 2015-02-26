@@ -65,5 +65,32 @@ This page will document the current data model / DB structure and note the chang
   - Rows - 2
   - Notes - Foreign Key table with ids for pre/primary school hierarachies
 
+### Schools Child
+  - Table Name - schools_child
+  - Rows - 1.5M
+  - Notes - This is a partitioned table which need not be partitioned but needs to be indexed properly. It has personal data of all the schoolcholdren in schools with their name, dob, mother tongue etc. This table is never imported into KLP-WWW as this data needs to be anonymised.
 
+### Schools Institution
+  - Table Name - schools_institution
+  - Rows - 24K
+  - Notes - This table has the basic information about the school (Along with DISE code).
 
+### Schools Institutions Address
+  - Table Name - schools_institution_address
+  - Rows - 116K
+  - Notes - This table contains extended information about the schools such as address and landmarks
+
+### Schools Institution category
+  - Table Name - schools_institution_category
+  - Rows - 7
+  - Notes - This table is a foreign key table for categories of schools institutions
+
+### Schools Institution Languages
+  - Table Name - schools_institution_languages
+  - Rows - 1.5K
+  - Notes - Mapping between schools institutions and medium of instructions (moi_type). This table can be merged into schools_institution table unless there is a good reason not to do so. 
+
+### Schools Intitution Management
+  - Table Name - schools_institution_management
+  - Rows - 24
+  - Notes - Foreign key table with type of schools management category. Useful in finding aided Vs unaided schools, public or private or thos e targetted towards a particular community (SC, ST, Muslim-Madrasa, sainik, NRI)
