@@ -114,3 +114,23 @@ This page will document the current data model / DB structure and note the chang
   - Table Name - schools_relations
   - Rows - 2.1 M
   - Notes - This is a partitioned table which is not used often. This contains information about families of the kids including mothers/Fathers names. This table will never be imported into KLPWWW as this information needs to be anonymised.
+
+### Schools Staff
+  - Table Name - schools_staff
+  - Rows - 16K
+  - Notes - Details of school teachers. Needs o be anonymised and cannot be imported into KLPWWW.
+
+### Schools Staff Qualification
+  - Table Name - schools_staff_qualification
+  - Rows - 9926
+  - Notes - This is a mapping table which links teacher id to their professional qualifications. This can be merged into schools_staff table unless there is a good reason not to.
+
+### Schools Staff Qualification
+  - Table Name - schools_staff_qualifications
+  - Rows - 21
+  - Notes - Foreign Key table. List of possible staff qualifications.
+
+### Schools Staff Type
+  - Table Name - schools_staff_type
+  - Rows - 4
+  - Notes - Foreign key table indicating the position of the teacher in the school hierarchy.
