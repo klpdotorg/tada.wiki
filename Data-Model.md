@@ -134,3 +134,28 @@ This page will document the current data model / DB structure and note the chang
   - Table Name - schools_staff_type
   - Rows - 4
   - Notes - Foreign key table indicating the position of the teacher in the school hierarchy.
+
+### Schools Student
+  - Table Name - schools_student
+  - Rows - 1.3M
+  - Notes - Partitoned table TBD
+
+### Schools Student Group Relation
+  - Table Name - schools_student_studentgrouprelation
+  - Rows - 6.8M
+  - Notes - This is a partitioned table that maps individual students to student groups (classes)
+
+### Schools Studentgroups
+  - Table Name - schools_studentgroup
+  - Rows - 1.1M
+  - Notes - Partitioned table that list student groups (classes) and maps them to schools.
+
+### Schools Tagged Item
+  - Table Name - schools_taggeditem
+  - Rows - 0
+  - Notes - Empty table probably can be removed safely after checking the code.
+
+### Schools User Assessments Permissions
+  - Table Name - schools_userassessmentpermissions
+  - Rows - 
+  - Notes - Highly partitioned table that might need to be removed after reworking the [user model permissions](https://github.com/klpdotorg/tada/wiki/User-Permissions-Model).
