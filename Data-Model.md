@@ -1,4 +1,4 @@
-This page will document the current data model / DB structure and note the chanegs which we will eventualy do for the new app. The transformations are listed table by table
+This page will document the current data model / DB structure and note the changes which we will eventualy do for the new app. The transformations are listed table by table
 
 ### Full History Table
   - Table Name - fullhistory_fullhistory
@@ -14,3 +14,16 @@ This page will document the current data model / DB structure and note the chane
   - Table Names - object_permissions_group_* ,object_permissions_institution_* 
   - Number of rows - variable
   - Notes - All these tables will be removed and user permissions needs to be recreated using [Django-guardian](https://github.com/lukaszb/django-guardian). Django-guradian uses object permissions internally but simplfies the user management and permissions model. More info about permissions [here](https://github.com/klpdotorg/tada/wiki/User-Permissions-Model)
+
+### Schools Academic Year
+  - Table Names - schools_academic_year
+
+### Schools Answers 
+  - Table Names - schools_answer
+
+### Schools Assessments
+  - Table Names - schools_assessment
+
+### School Assesment Class Association
+  - Table Names - schools_assessment_class_association
+
