@@ -44,3 +44,26 @@ This page will document the current data model / DB structure and note the chang
   - Table Name - schools_assessment_lookup
   - Rows - 0
   - Notes - Currently unused it seems. a possible candidate for removal from the db after going through the code.
+
+### Schools assessment studentgroup association
+  - Table name - schools_assessment_studentgroup_association
+  - Rows - 168K
+  - Notes - Mapping table for studentgroups (classes) to assessements
+
+### Schools Boundary
+  - Table Name - schools_boundary
+  - Rows - 2864 
+  - Notes - This is the master mapping table of boundaries of primary schools and preschools. It also has a flag which notes whethere it is active or inactive.
+
+### Schools Boundary Category
+  - Table Name - schools_boundary_category
+  - Rows - 7
+  - Notes - Foreign key table with ids for different hierarchies of primary/pre school boundaries
+
+### Schools Boundary Type
+  - Table Name - schools_boundary_type
+  - Rows - 2
+  - Notes - Foreign Key table with ids for pre/primary school hierarachies
+
+
+
