@@ -94,3 +94,23 @@ This page will document the current data model / DB structure and note the chang
   - Table Name - schools_institution_management
   - Rows - 24
   - Notes - Foreign key table with type of schools management category. Useful in finding aided Vs unaided schools, public or private or thos e targetted towards a particular community (SC, ST, Muslim-Madrasa, sainik, NRI)
+
+### Schools Medium of Instructions
+  - Table Name - schools_moi_type
+  - Rows - 18
+  - Notes - Foreign key tables with list of languages used as medium of instructions
+
+### Schools Programme
+  - Table Name - schools_programme
+  - Rows - 62
+  - Notes - List of programmes on which assessments are made with name, start-date and end-date
+
+### Schools Questions
+  - Table Name - schools_question
+  - Rows - 6K
+  - Notes - List of assessment questions with max/min scores or grades, order and double entry flag. This can only be modified by the superuser/admin.
+
+### Schools Relations
+  - Table Name - schools_relations
+  - Rows - 2.1 M
+  - Notes - This is a partitioned table which is not used often. This contains information about families of the kids including mothers/Fathers names. This table will never be imported into KLPWWW as this information needs to be anonymised.
