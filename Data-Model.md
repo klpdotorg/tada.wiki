@@ -16,14 +16,31 @@ This page will document the current data model / DB structure and note the chang
   - Notes - All these tables will be removed and user permissions needs to be recreated using [Django-guardian](https://github.com/lukaszb/django-guardian). Django-guradian uses object permissions internally but simplfies the user management and permissions model. More info about permissions [here](https://github.com/klpdotorg/tada/wiki/User-Permissions-Model)
 
 ### Schools Academic Year
-  - Table Names - schools_academic_year
+  - Table Name - schools_academic_year
+  - Rows - 22 (as on 26th Feb 2015)
+  - Notes - This table will not be touched and used as it is. This has id to academic mapping and is used in different table for associating data with academic year.
 
 ### Schools Answers 
-  - Table Names - schools_answer
+  - Table Name - schools_answer
+  - Rows - about 21M rows (as on 26th Feb 2015)
+  - Notes - This table is one of the largest in the syetm and is used for storing answers for all the assessment. The indexes need to be reworked on these after completing the queries. This is not optimised for various query patterns. Inserts should be fast in this table as much of the data entry is into this table. This also has foreign keys into several other tables. Also fields to be noted include flexi_data and double_entry columns. This table is also partitioned and may need to be repartitioned for optimising input.
 
 ### Schools Assessments
-  - Table Names - schools_assessment
+  - Table Name - schools_assessment
+  - Rows - 257
+  - Notes - This table has all the assessment metadata. Notable fields are double entry and flexi fields. Need to find out more about primary_field_name and primary_field_type.
 
-### School Assesment Class Association
-  - Table Names - schools_assessment_class_association
+### School Assessment Class Association
+  - Table Name - schools_assessment_class_association
+  - Rows - 0 
+  - Notes - Currently unused it seems. a possible candidate for removal from the db after going through the code.
 
+### School Assessment Instituion Assessment
+  - Tables Name - schools_assessment_institution_association
+  - Rows - 5.2K
+  - Notes - Mapping table between assessmnet and institution
+
+### School Assessment Lookup
+  - Table Name - schools_assessment_lookup
+  - Rows - 0
+  - Notes - Currently unused it seems. a possible candidate for removal from the db after going through the code.
