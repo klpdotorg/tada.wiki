@@ -138,7 +138,7 @@ This page will document the current data model / DB structure and note the chang
 ### Schools Student
   - Table Name - schools_student
   - Rows - 1.3M
-  - Notes - Partitoned table TBD
+  - Notes - Partitoned table TBD. This table is used to map a child_id to a student_id which is associated with a institution/school. 
 
 ### Schools Student Group Relation
   - Table Name - schools_student_studentgrouprelation
