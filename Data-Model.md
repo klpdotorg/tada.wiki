@@ -159,3 +159,53 @@ This page will document the current data model / DB structure and note the chang
   - Table Name - schools_userassessmentpermissions
   - Rows - 
   - Notes - Highly partitioned table that might need to be removed after reworking the [user model permissions](https://github.com/klpdotorg/tada/wiki/User-Permissions-Model).
+
+### Feedback from Hipchat (Referenced in code by FIXMEs)
+  1. Need to think about payments related number of entries made. This is currently done using full_history table. @BrijeshP need to look at the script to see how we can rework this
+
+  2. Relook at the partition logic and see if we need them. We should at indexes and then again before going down the partitioning route. Agree with @sanjay on this. Need to get some more data about this.
+
+  3. Need to look at Django reversion and see if we can have some history.
+
+  4. schools_academic_year - add a start year and an end year.
+
+  5. schools_questions Need to look at connection of content_type_id and object_id. Also see if we can move schools_answers related to students and schools in different tables.
+
+  6. schools_answers Need to relook at Schools answers and see if we need to split it into separate tables for grades and scores table. klpproduction=# select count(*),typ from schools_assessment group by typ;
+count | typ 
+-------+-----
+254 | 3
+6 | 1
+
+  7. Schools_assessment tables What does typ mean and do we separate assesments based on types ? klpproduction=# select count(*),active from schools_boundary group by active;
+count | active 
+-------+--------
+2843 | 2
+7 | 1
+14 | 0
+
+  8. schools_boundary What does the active field mean ?
+
+  9. What is the relationship between schools_child and schools_student ? how does this affect promotion of students ? Also what does active mean ?
+
+  10. Mapping between KLP_ID and DISE_ID is per academic year. Need to figure how to tie this back to schools_institution
+
+  11. There is a large difference between the number of rows in schools_institution and schools_institution_address ? Why is this there should ideally be 1:1 correspondence between them. There is a case to be made to actually merge these tables.
+
+  12. Find out the entries in schools_institution_address for whcih there are no keys from schools_institution. These can be deleted. Is there a case where these need not be deleted.
+
+  13. In the table schools_institution_management it would be nice to add a column called description that adds a human readbale exapnsion of the acronyms used.
+
+  14. If we split schools_answers then we will need to split schools_questions as well along assessments of student/Schools boundary. Also since the table is small then we can keep graded questions and scored questions in the same table.
+
+  15. In table schools_staff active has 3 values 0,1,2 What do each of these mean;
+
+  16. What does uid mean in schools_staff ? It doesn't make any sense currently.
+
+  17. There is no need to merge schools_staff and schools_staff_qualification(s) as that would need json columns.
+
+  18. What does the other_student_id mean in the school_student ? Probably some historical crud that has stuck around.
+
+  19. In schools_studentgroup there are two groups types Class corressponds to schools and center corresponds to Preschool. IS this right ?
+
+  20. Schools_taggeditem table can be deleted. It is a vestige of some old experimentation.
