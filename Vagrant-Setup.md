@@ -17,9 +17,17 @@ This will take some time to download the box as it is a large download and then 
 
 ### Python
 * $ apt-get install python-setuptools
-* sudo easy_install pip
-* sudo -H pip install virtualenv
-* sudo -H pip install virtualenvwrapper
-
+* $ sudo easy_install pip
+* $ sudo -H pip install virtualenv
+* $ sudo -H pip install virtualenvwrapper
+* Also please read [Virtualenvwrapper docs](http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html)
 ---
 
+### Setup the project
+* $ mkdir klp
+* $ cd klp
+* $ git clone https://github.com/klpdotorg/tada.git
+* $ cd tada
+* $ mkvirtualenv tada
+* $ workon
+* $ pip install base/requirements.txt
