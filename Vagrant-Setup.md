@@ -21,6 +21,7 @@ This will take some time to download the box as it is a large download and then 
 * $ sudo -H pip install virtualenv
 * $ sudo -H pip install virtualenvwrapper
 * Also please read [Virtualenvwrapper docs](http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html)
+
 ---
 
 ### Setup the project
@@ -30,4 +31,4 @@ This will take some time to download the box as it is a large download and then 
 * $ cd tada
 * $ mkvirtualenv tada
 * $ workon
-* $ pip install base/requirements.txt
+* $ pip install -r base/requirements.txt
