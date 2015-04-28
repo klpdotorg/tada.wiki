@@ -25,7 +25,7 @@ URL : /GET /api/v:version/schools/info
 URL: GET /api/v:version/schools/school/:id  
 
 ### Assessments
-1. View consolidated list of Assessments (similar to doing a call to the APIs below)  
+1. View consolidated list of Assessments (similar to doing a call to both the APIs below)  
 URL : GET /api/v:version/assessments/list. Returns assessment name, assessment type, assessment ID and start and end dates.  
 **FIXME**: Find a good default per page  
 **FIXME**: Also need a good list of filters  
@@ -63,3 +63,22 @@ URL : /api/v:version/boundary/schools/:district_id/project/list
 
 3. View list of schools boundary by district id -> project id -> circle id  
 URL : /api/v:version/boundary/schools/:district_id/:project_id/circle/list
+
+## Programme
+1. View consolidated list of Programmes (similar to doing a call to both the APIs below)  
+URL : GET /api/v:version/programme/list. Returns programme name, programme type, programme ID and start and end dates.  
+**FIXME**: Find a good default per page  
+**FIXME**: Also need a good list of filters  
+
+2. View list of Institution programmes  
+URL : GET /api/v:version/programmes/institution/list. Returns programme name, programme type, programme ID and start and end dates.  
+**FIXME**: Find a good default per page  
+**FIXME**: Also need a good list of filters
+
+3. View list of Student programmes  
+URL : GET /api/v:version/programmes/student/list. Returns programme name, programme type, programme ID and start and end dates.  
+**FIXME**: Find a good default per page  
+**FIXME**: Also need a good list of filters
+
+4. View info on a particular programme  
+URL : /api/v:version/programmes/programme/:id  
