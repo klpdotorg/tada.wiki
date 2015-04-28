@@ -33,3 +33,23 @@ URL : GET /api/v:version/assessments/list. Returns assessment name, Assessment I
 2. View info on a particular Assessment  
 URL : /api/v:version/assessments/assessment/:id  
 
+### Boundaries  
+All of these return boundary id and boundary name
+   
+1. View list of schools boundary by district  
+URL : /api/v:version/boundary/schools/district/list  
+
+2. View list of schools boundary by district id -> blocks  
+URL : /api/v:version/boundary/schools/:district_id/block/list  
+
+3. View list of schools boundary by district id -> block id -> cluster id  
+URL : /api/v:version/boundary/schools/:district_id/:block_id/cluster/list  
+
+4. View list of preschools boundary by district  
+URL : /api/v:version/boundary/preschools/district/list  
+
+5. View list of preschools boundary by district id -> project  
+URL : /api/v:version/boundary/schools/:district_id/project/list  
+
+3. View list of schools boundary by district id -> project id -> circle id  
+URL : /api/v:version/boundary/schools/:district_id/:project_id/circle/list
