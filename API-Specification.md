@@ -25,12 +25,22 @@ URL : /GET /api/v:version/schools/info
 URL: GET /api/v:version/schools/school/:id  
 
 ### Assessments
-1. View list of Assessments  
-URL : GET /api/v:version/assessments/list. Returns assessment name, Assessment ID and start and end dates.  
+1. View consolidated list of Assessments (similar to doing a call to the APIs below)  
+URL : GET /api/v:version/assessments/list. Returns assessment name, assessment type, assessment ID and start and end dates.  
 **FIXME**: Find a good default per page  
 **FIXME**: Also need a good list of filters  
 
-2. View info on a particular Assessment  
+2. View list of Institution Assessments  
+URL : GET /api/v:version/assessments/institution/list. Returns assessment name, assessment type, assessment ID and start and end dates.  
+**FIXME**: Find a good default per page  
+**FIXME**: Also need a good list of filters
+
+3. View list of Student Assessments  
+URL : GET /api/v:version/assessments/student/list. Returns assessment name, assessment type, assessment ID and start and end dates.  
+**FIXME**: Find a good default per page  
+**FIXME**: Also need a good list of filters
+
+4. View info on a particular Assessment  
 URL : /api/v:version/assessments/assessment/:id  
 
 ### Boundaries  
