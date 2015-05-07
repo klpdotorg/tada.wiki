@@ -29,6 +29,6 @@ This will take some time to download the box as it is a large download and then 
 * $ cd klp
 * $ git clone https://github.com/klpdotorg/tada.git
 * $ cd tada
-* $ mkvirtualenv tada [EDIT: virtualenv <virtualenvname> worked for me]
+* $ mkvirtualenv tada
 * $ workon 
 * $ pip install -r requirements/base.txt
