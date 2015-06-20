@@ -16,6 +16,8 @@ Second attempt at migration (Importing individual tables via CSV): Jun 18, 2015.
 
 ​- Some of the columns have data type mismatches (Int fields have char values. Eg. boundary_category_id). Why? Vinayak to explore EMS DB and get back. Subha worked around this temporarily by deleting these aberrant rows in the CSV file.
 
+- We need the col sequencing of the tables as exported in CSV from EMS. There's a mismatch between the new DB and old EMS schema. Vinayak said he'd modify the models.py of TADA so it matches what's presently on EMS. ETA for this is Monday, Jun 22. If not possible, he will document the order of cols for tables so it is easier for Subha/Haris to do the import.
+
 -​ Column sequencing issue can be resolved by specifying order of columns in the \copy command to correspond to exact order in CSV file. Subha confirmed this works.
 
 - Data import still didn't work because of Foreign key constraint issues. Tables have to be imported in the correct order to avoid this. Subha/Haris to tackle this by looking at the EMS schema and Vinayak to help with it if going gets tough.
