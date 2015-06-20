@@ -1,4 +1,4 @@
-First attempt at migration (Importing the whole DB):
+**First attempt at migration (Importing the whole DB):**
 
 1. Get the dump.
 2. Create a local db with that dump.
@@ -11,8 +11,8 @@ In this approach, old and new tables will co-exist in the same DB. Subha/Haris t
 
 Second attempt at migration (Importing individual tables via CSV): Jun 18, 2015.
 
-Meeting on Jun 18, 2015 @ 5 PM.
-Attendees: Subha, Vinayak, Haris
+**Meeting on Jun 18, 2015 @ 5 PM.**
+**Attendees: Subha, Vinayak, Haris**
 
 ​- Some of the columns have data type mismatches (Int fields have char values. Eg. boundary_category_id). Why? Vinayak to explore EMS DB and get back. Subha worked around this temporarily by deleting these aberrant rows in the CSV file.
 
