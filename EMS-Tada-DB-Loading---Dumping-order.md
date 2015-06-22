@@ -38,7 +38,6 @@
   3. schools_boundarytype
   4. schools_institutionmanagement
   5. schools_institutioncategory
-  6. schools_institutionmanagement
   7. schools_moitype
   8. schools_stafftype
   9. schools_qualificationslist
