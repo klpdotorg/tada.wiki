@@ -61,3 +61,47 @@
   27. schools_staffqualification => schools_qualificationslist, schools_staff
   28. schools_staffstudentgrouprelation => schools_academicyear, schools_staff
   29. schools_studentstudentgrouprelation => schools_academicyear, schools_studentgroup, schools_student
+
+## Copy commands
+
+\copy schools_academicyear(id,name,active,start_year,end_year) FROM 'tada_tbl_dump/schools_academicyear.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_boundarycategory(id,boundary_category) FROM 'tada_tbl_dump/schools_boundarycategory.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_boundarytype(id,boundary_type) FROM 'tada_tbl_dump/schools_boundarytype.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_institutionmanagement(id,name) FROM 'tada_tbl_dump/schools_institutionmanagement.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_institutioncategory(id,name,category_type) FROM 'tada_tbl_dump/schools_institutioncategory.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_institutionmanagement(id,name) FROM 'tada_tbl_dump/schools_institutionmanagement.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_moitype(id,name) FROM 'tada_tbl_dump/schools_moitype.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_stafftype(id,staff_type,category_type) FROM 'tada_tbl_dump/schools_stafftype.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_qualificationlist(id,qualification) FROM 'tada_tbl_dump/schools_qualificationlist.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_boundary(id,parent_id,name,boundary_category_id,boundary_type_id,active) FROM 'tada_tbl_dump/schools_boundary.csv' DELIMITER ';' CSV HEADER;
+
+\copy schools_programmeinstitution(id,name,description,start_date,end_date,active,programme_institution_category_id) FROM 'tada_tbl_dump/schools_programmeinstitution.csv' DELIMITER ';' CSV HEADER;
+
+\copy schools_programmestudent(id,name,description,start_date,end_date,active,programme_institution_category_id) FROM 'tada_tbl_dump/schools_programmestudent.csv' DELIMITER ';' CSV HEADER;
+
+\copy schools_assessmentinstitution(id,programme_id,name,start_date,end_date,query,active,double_entry,flexi_assessment,primary_field_name,"PRIMARY_FIELD_TYPE") FROM 'tada_tbl_dump/schools_assessmentinstitution.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_assessmentstudent(id,programme_id,name,start_date,end_date,query,active,double_entry,flexi_assessment,primary_field_name,"PRIMARY_FIELD_TYPE") FROM 'tada_tbl_dump/schools_assessmentstudent.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_questioninstitution(id,name,question_type,score_min,score_max,grade,"order",double_entry,active,assessment_id) FROM 'tada_tbl_dump/schools_questioninstitution.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_questionstudent(id,name,question_type,score_min,score_max,grade,"order",double_entry,active,assessment_id) FROM 'tada_tbl_dump/schools_questionstudent.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_answerinstitution(id,question_id,answer_score,answer_grade,double_entry,status,creation_date,last_modified_date,flexi_data,last_modified_by_id,user1_id,user2_id) FROM 'tada_tbl_dump/schools_answerinstitution.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_answerstudent(id,question_id,answer_score,answer_grade,double_entry,status,creation_date,last_modified_date,flexi_data,last_modified_by_id,user1_id,user2_id) FROM 'tada_tbl_dump/schools_answerstudent.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_institution(id,dise_code,name,institution_gender,active,boundary_id,cat_id,mgmt_id,address,area,instidentification,instidentification2,landmark,pincode,route_information) FROM 'tada_tbl_dump/schools_institution.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_student(id,active,dob,first_name,gender,last_name,middle_name,mt_id,uid) FROM 'tada_tbl_dump/schools_student.csv' DELIMITER ',' CSV HEADER;
+
+\copy schools_relations(id,relation_type,first_name,middle_name,last_name,student_id) FROM 'tada_tbl_dump/schools_relations.csv' DELIMITER ',' CSV HEADER;
