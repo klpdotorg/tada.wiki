@@ -12,7 +12,7 @@ Not every workflow has been detailed. But a basic set that entails a discussion 
 
 # Workflow: Modify Class
 ## Role: DEO
-!Modify Class](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyClass.jpg)
+![Modify Class](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyClass.jpg)
 
 ## Workflow: Modify Primary School
 In the two mock ups below, the panels are orange / green to distinguish the heirarchy. Not sure how feasable this is. But it brings a clear distinction in the hierarchies with the help of colour.
