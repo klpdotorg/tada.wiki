@@ -1,4 +1,8 @@
-Keeping all the workflow mockup on this page. No drastic changes from the existing EMS have been proposed here. The Thoughtworks design suggestions have been factored into this design. Colour palette is the same as the KLP Website [$brand-orange, $pink-salmon, $green-leaf and $brand-blue]
+Keeping all the workflow mock-up images on this page. No drastic changes from the existing EMS have been proposed here. The Thoughtworks design suggestions have been factored into this design. Colour palette is the same as the KLP Website [$brand-orange, $pink-salmon, $green-leaf and $brand-blue]. 
+
+Likely UI stack - Twitter bootstrap, Jquery
+Interesting table design here - [HTML Table](http://mindmup.github.io/editable-table/)
+Not sure how validations world work with this, but looks like a great option.
 
 Not every workflow has been detailed. But a basic set that entails a discussion are below. 
 
@@ -42,7 +46,7 @@ Again the DEOs don't have permissions to modify boundaries and necessary alerts 
 
 # Workflow: Map Students to a Centre
 ## Role: DEO
-![Map students](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_MaoStudentsToCentre.jpg)
+![Map students](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_MapStudentsToCentre.jpg)
 
 # Workflow: Manage Programs
 ## Role: Admin
