@@ -1,4 +1,4 @@
-Keeping all the workflow mock-up images on this page. No drastic changes from the existing EMS have been proposed here. The Thoughtworks design suggestions have been factored into this design. Colour palette is the same as the KLP Website [$brand-orange, $pink-salmon, $green-leaf and $brand-blue]. 
+Keeping all the workflow mock-up images on this page. No drastic changes from the existing EMS have been proposed here. The Thoughtworks design suggestions have been factored into this design. Colour palette is the same as the KLP Website [$brand-orange, $pink-salmon, $green-leaf and $brand-blue]. Some entities may have fewer or more fields, I haven't looked at the DB, but the forms will align with attributes in the DB eventually.
 
 Likely UI stack - Twitter bootstrap, Jquery
 Interesting table design here - [HTML Table](http://mindmup.github.io/editable-table/)
