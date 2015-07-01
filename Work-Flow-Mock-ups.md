@@ -87,7 +87,7 @@ This starts with a list and on adding the User, the list gets refreshed. Not sur
 
 # Worflow: Admin Toolbar - Map Assessments
 ## Role: Admin
-This is currently being done from the backend. Wondering if it can be done from the Admin interface.
+This is currently being done from the backend. Wondering if it can be done from the Admin interface. If we have class and assessment type info against the assessment, this command should be able to determine the class id to use for mapping, from the school id provided. This is an improvement over the current workflow and saves the admin from running a query for class ids.
 ![Map Assessments](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_MapAssessments.jpg)
 
 # Worflow: Admin Toolbar -Activate/Deactivate Entities
