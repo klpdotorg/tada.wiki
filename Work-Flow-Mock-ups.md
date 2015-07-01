@@ -13,6 +13,10 @@ Not every workflow has been detailed. But a basic set that entails a discussion 
 # Workflow: Modify Class
 ## Role: DEO
 ![Modify Class](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyClass.jpg)
+## Workflow: Add Primary School
+All add operations will be on click of right top orange buttons, that will then populate the work area with an add form. On successful addition, the tree will refresh with the new object and can be clicked on to Modify/Delete
+## Role: DEO
+![Modify School](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AddSchool.jpg)
 
 ## Workflow: Modify Primary School
 In the two mock ups below, the panels are orange / green to distinguish the heirarchy. Not sure how feasable this is. But it brings a clear distinction in the hierarchies with the help of colour.
@@ -56,6 +60,7 @@ This screen is an admin screen and uses a modal each for adding program and addi
 ![Manage Programs](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ManagePrograms.jpg)
 ![Add Program](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_AddProgram.jpg)
 ![Add Assessment](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_AddAssessment.jpg)
+![Edit Assessment](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_EditAssessment.jpg)
 
 # Workflow: Assessment Entry
 ## Role: DEO
@@ -65,4 +70,33 @@ This screen is the assessment entry screen and closely follows the thoughtworks 
 ![Assessment Entry](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AssessmentEntry.jpg)
 ![Add Student](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AssessmentAddStudent.jpg)
 
+# Worflow: Admin Toolbar - Add Root Boundary
+## Role: Admin
+![Add Root Boundary](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_AddDistrict.jpg)
+
+# Worflow: Admin Toolbar - Assign Permissions
+## Role: Admin
+![Assign Permissions](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_AssignPermissions.jpg)
+
+# Worflow: Admin Toolbar - Add Users
+## Role: Admin
+This starts with a list and on adding the User, the list gets refreshed. Not sure if Edit should be a separate modal or we allow edits inside the table. Can decide based on implementation. This is the case with all tables have objects for edit.
+![List Users](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ListUsers.jpg)
+![Create User](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_CreateUser.jpg)
+![Edit User](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_EditUser.jpg)
+
+# Worflow: Admin Toolbar - Map Assessments
+## Role: Admin
+This is currently being done from the backend. Wondering if it can be done from the Admin interface.
+![Map Assessments](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_MapAssessments.jpg)
+
+# Worflow: Admin Toolbar -Activate/Deactivate Entities
+## Role: Admin
+This is a functionality of the current ems that allows the admin the resurrect "deleted" objects - Since that are only soft deleted. Rarely used, but the intention was to audit/log any such activity on the database.
+![Activate Entity](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ActivateEntity.jpg)
+
+# Worflow: Admin Toolbar - Dashboard
+## Role: Admin
+This is a brand new feature. I think the data is all there. But I'm not sure from a performance point of view how much of this is feasible. Also it allows for generating and downloading the DEO report on the fly. I'm not sure that is possible either. Instant download or Trigger for e-mail are the two ways to generate reports of this screen. We can discuss at implementation phase, which is likely to work. 
+![Admin Dashboard](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_Dashboard.jpg)
 
