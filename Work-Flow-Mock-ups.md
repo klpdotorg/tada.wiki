@@ -10,6 +10,23 @@ Not every workflow has been detailed. But a basic set that entails a discussion 
 ## Role: DEO
 ![Welcome Screen](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_Login.jpg)
 
+# Workflow: Modify Block
+Again the DEOs don't have permissions to modify boundaries and necessary alerts are indicated.
+
+## Role: DEO
+![Modify Block](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyBlock.jpg)
+
+## Role: Admin
+![Modify Block -admin](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ModifyBlock.jpg)
+# Workflow: Modify Cluster
+In the two mock ups below the roles of the admin and DEO have been distinguished by the introduction of the admin tool bar. Also the DEOs don't have permissions to modify boundaries and necessary alerts are indicated.
+
+## Role: DEO
+![Modify Cluster](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyCluster.jpg)
+
+## Role: Admin
+![Modify Cluster -admin](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ModifyCluster.jpg)
+
 ## Workflow: Add Primary School
 All add operations will be on click of right top orange buttons, that will then populate the work area with an add form. On successful addition, the tree will refresh with the new object and can be clicked on to Modify/Delete
 ## Role: DEO
@@ -26,24 +43,6 @@ In the two mock ups below, the panels are orange / green to distinguish the heir
 # Workflow: Modify Class
 ## Role: DEO
 ![Modify Class](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyClass.jpg)
-
-# Workflow: Modify Cluster
-In the two mock ups below the roles of the admin and DEO have been distinguished by the introduction of the admin tool bar. Also the DEOs don't have permissions to modify boundaries and necessary alerts are indicated.
-
-## Role: DEO
-![Modify Cluster](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyCluster.jpg)
-
-## Role: Admin
-![Modify Cluster -admin](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ModifyCluster.jpg)
-
-# Workflow: Modify Block
-Again the DEOs don't have permissions to modify boundaries and necessary alerts are indicated.
-
-## Role: DEO
-![Modify Block](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyBlock.jpg)
-
-## Role: Admin
-![Modify Block -admin](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ModifyBlock.jpg)
 
 # Workflow: Add students
 ## Role: DEO
