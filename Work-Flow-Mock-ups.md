@@ -10,9 +10,6 @@ Not every workflow has been detailed. But a basic set that entails a discussion 
 ## Role: DEO
 ![Welcome Screen](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_Login.jpg)
 
-# Workflow: Modify Class
-## Role: DEO
-![Modify Class](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyClass.jpg)
 ## Workflow: Add Primary School
 All add operations will be on click of right top orange buttons, that will then populate the work area with an add form. On successful addition, the tree will refresh with the new object and can be clicked on to Modify/Delete
 ## Role: DEO
@@ -25,6 +22,10 @@ In the two mock ups below, the panels are orange / green to distinguish the heir
 
 ## Role: DEO
 ![Modify Preschool](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyPreschool.jpg)
+
+# Workflow: Modify Class
+## Role: DEO
+![Modify Class](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyClass.jpg)
 
 # Workflow: Modify Cluster
 In the two mock ups below the roles of the admin and DEO have been distinguished by the introduction of the admin tool bar. Also the DEOs don't have permissions to modify boundaries and necessary alerts are indicated.
