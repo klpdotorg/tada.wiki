@@ -40,6 +40,10 @@ In the two mock ups below, the panels are orange / green to distinguish the heir
 ## Role: DEO
 ![Modify Preschool](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyPreschool.jpg)
 
+# Workflow: View Class
+## Role: DEO
+![View Class](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ViewClass.jpg)
+
 # Workflow: Modify Class
 ## Role: DEO
 ![Modify Class](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyClass.jpg)
@@ -48,19 +52,33 @@ In the two mock ups below, the panels are orange / green to distinguish the heir
 ## Role: DEO
 ![Add Students](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AddStudents.jpg)
 
-# Workflow: Map Students to a Centre
+# Workflow: List Students/ Map Students to a Centre
 ## Role: DEO
 ![Map students](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_MapStudentsToCentre.jpg)
+
+# Workflow: Edit Student
+## Role: DEO
+![Edit student](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_MapStudentsToCentre.jpg)
 
 # Workflow: Manage Programs
 ## Role: Admin
 
-This screen is an admin screen and uses a modal each for adding program and adding assessment, that have been indicated below. On completion of entry in the modal, the drop down for Programs and the table of assessments should get refreshed.
+This screen is an admin screen and uses a modal each for adding program and adding assessment, that have been indicated below. On completion of entry in the modal, the drop down for Programs and the table of assessments should get refreshed. 
+
+Note the option of "COPY ASSESSMENT" -It duplicates the assessment along with the questions. Very useful - in copying pretest to posttest - which are usually identical.
 
 ![Manage Programs](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ManagePrograms.jpg)
 ![Add Program](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_AddProgram.jpg)
 ![Add Assessment](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_AddAssessment.jpg)
 ![Edit Assessment](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_EditAssessment.jpg)
+
+# Workflow: Manage Questions
+## Role: Admin
+
+You can get to this screen by clicking on the Questions button for any selected program and against a corresponding assessment.
+
+![Manage Questions](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_ManageQuestions.jpg)
+![Add Question](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_AddQuestion.jpg)
 
 # Workflow: Assessment Entry
 ## Role: DEO
@@ -99,4 +117,3 @@ This is a functionality of the current ems that allows the admin the resurrect "
 ## Role: Admin
 This is a brand new feature. I think the data is all there. But I'm not sure from a performance point of view how much of this is feasible. Also it allows for generating and downloading the DEO report on the fly. I'm not sure that is possible either. Instant download or Trigger for e-mail are the two ways to generate reports of this screen. We can discuss at implementation phase, which is likely to work. 
 ![Admin Dashboard](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_Dashboard.jpg)
-
