@@ -58,7 +58,7 @@ In the two mock ups below, the panels are orange / green to distinguish the heir
 
 # Workflow: Edit Student
 ## Role: DEO
-![Edit student](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_MapStudentsToCentre.jpg)
+![Edit student](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_ModifyStudent.jpg)
 
 # Workflow: Manage Programs
 ## Role: Admin
