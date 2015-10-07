@@ -6,9 +6,20 @@ Currently the Double Entry is supported for answers. Double entry ensures that t
      * In the 2nd attempt, if the entries are not matching then they are sent back to the UI in the form of an array and the UI will highlight those in red. The user will then modify or apply the same data and this will be added to the finalized database.
 
   2. **Temp holding table**
-   
+     The temp holding table (temp_answers) is identical to the answers table in schema. This is like the holding area for the answers so that only double checked answers or high confidence answers make it to the final table. There will be logging entries even for entries to the temp table.
+
   3. **Logging for compensation**
+     For any addition or edition of an entity, we will have a logging entry. Each logging entry will have the following format / information:
+     * DEO user name
+     * Timestamp
+     * Entity name
+     * Operation (one of Addition or Edition)
 
   4. **Running it in a transaction**
+     When the 2nd entry of the double entry is made, then the following operations should be run in a transaction so that it is atomic.
+     * Remove entries from the temp_answers table.
+     * Add entries into the answers table.
+     * Add entries to the logging compensation table
 
   5. **Error handling in the API**
+     There needs to be agreement between the API and front-end about how to handle errors in the double entry. We explicitly decided that state should not be maintained in the backend due to network errors.
