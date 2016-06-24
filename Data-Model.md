@@ -209,3 +209,21 @@ count | active
   19. In schools_studentgroup there are two groups types Class corressponds to schools and center corresponds to Preschool. IS this right ?
 
   20. Schools_taggeditem table can be deleted. It is a vestige of some old experimentation.
+
+----
+We are adding a last verified on the School in both EMS and dubdubdub.
+
+CHANGE REQUIRED:
+We add a last verified field to the school table. 
+This has a foreign key constraint to the academic year table id.
+For the lack of infrastructure on EMS, we will hack the both DBs.
+
+we always juxtapose DISE data with KLP Data. It may look something like this
+
+# of Boys    # of Girls     Total   
+XX              YY              ZZ       DISE | Last updated in 2014-2015
+AA              BB              CC       KLP  | Last updated in 2008-2009
+
+We have a cross verification process in Akshara, where we verify the child data for the whole school, every child in the school. 
+
+Only when this is done for all classed in thee school should a school have last_verified field updated to the current academic year ( year in which the cross verification should be done).
