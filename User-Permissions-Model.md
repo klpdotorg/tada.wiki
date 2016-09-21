@@ -8,7 +8,7 @@
      - Schools -> Teachers
      - Schools -> Students
      - Schools -> Assessments
-  - Schools -> Class (StudentGroups)
+     - Schools -> Class (StudentGroups)
   - Assessments have Questions and Answers
     - Assessments -> Questions (only Admin can have these)
     - Assessments -> Answers (Admin, DEE, DEO can be given permissions to add answers)
@@ -16,7 +16,7 @@
 ## Roles
   - Admin [All Perms everywhere, can create users, Can add questions to assessments]
   - DEE (Data Entry Executive) [Can assign permissions to those entities below his hierarchy]
-  - DEO (Data Entry Operator) [Can only modify/add/delete objects to which he does not have permissions]
+  - DEO (Data Entry Operator) [Can only modify/add/delete objects to which he does have permissions]
 
 ## Permissions
   - Add
