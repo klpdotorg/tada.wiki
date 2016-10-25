@@ -1,6 +1,6 @@
 Some notes I made after talking to Megha about permissions/programs etc..
 
-- DEO permissions are of two types -- boundary and assessments. A DEO can have access to a boundary but not necessary all the assessments under the boundary. That's optional and the UI supports choosing the assessments under a boundary that a DEO needs access to. Also, each DEO can have access to only a specific boundary and be 
+- DEO permissions are of two types -- boundary and assessments. A DEO can have access to a boundary but not necessary all the assessments under the boundary. That's optional and the UI supports choosing the assessments under a boundary that a DEO needs access to. Also, each DEO can have access to only a specific boundary. Having permissions to a boundary does not imply that the DEO can enter assessments under that boundary. Boundary permissions and Boundary-Assessment permissions have been maintained separately in the DB.
 **TODO: Haris - we need a way to query all the assessments under a boundary (whether it be district/block/cluster). We need a REST endpoint that does this efficiently. If this requires a change in DB, this is the time to get it worked out with Shivangi**
 
 - Permissions - Following on from the point above, when a user logs into the frontend, we need
