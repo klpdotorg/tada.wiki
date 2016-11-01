@@ -12,4 +12,8 @@ Some notes I made after talking to Megha about permissions/programs etc..
 
 - For the frontend -- once a program is deactivated, no edits are possible to it
 
+Solved:
+
 - **Need a REST endpoint that'll return programs for primary or preschool. Right now, there's only a single endpoint and I didn't see anything that tells me if its primary or preschool. Haris?**
+
+Fix: Each programme record returned by the programmes/ endpoint will have the following field now: `programme_institution_category":{"id":2,"boundary_type":"PreSchool"}`
