@@ -18,7 +18,30 @@ curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3
 
 You cannot edit the `id` and the `username` fields. However, if you try, no errors will be thrown. That is by design apparently of the DRF library. Refer https://github.com/tomchristie/django-rest-framework/issues/1655#issuecomment-47097476.
 
+## Programmes
+
+```
+curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X POST -d '{"active":"0","description":"Delete","name":"Delete","programme_institution_category":"1"}' "http://localhost:8000/api/v1/programmes/" | python -m json.tool
+
+{
+    "active": 0,
+    "description": "Delete",
+    "end_date": "2017-05-30",
+    "id": 68,
+    "name": "Delete",
+    "programme_institution_category": 1,
+    "start_date": "2016-12-20"
+}
+```
+
+The field is actually a FK to BoundaryType. Like so:
+```
+programme_institution_category = models.ForeignKey(BoundaryType,blank=True, null=True)
+```
+
+So you would have to pass in `programme_institution_category:1` if that is a Primary School and pass in `programme_institution_category:2` if it is a PreSchool.
 --------------------------------------------------
+# Initial definitions
 
 The API Endpoints will be classified into 3 parts
 * Viewing and Listing Entities (read only with some filtering) - GET Calls
