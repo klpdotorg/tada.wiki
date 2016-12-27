@@ -2,12 +2,15 @@
 The add/create user functionality is still the `/register/` endpoint. To list all the users and modify any of them, you have `/auth/users/` endpoint now.
 
 So the PATCH would look something like:
-```curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X PATCH -d '{"password":"nyo"}' "http://localhost:8000/auth/users/4/"
+
+```
+curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X PATCH -d '{"password":"nyo"}' "http://localhost:8000/auth/users/4/"
 ```
 
 or:
 
- ```curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X PATCH -d '{"first_name":"kyo", "last_name":"kusanagi"}' "http://localhost:8000/auth/users/4/"
+```
+curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X PATCH -d '{"first_name":"kyo", "last_name":"kusanagi"}' "http://localhost:8000/auth/users/4/"
 
 
 {"email":"huru@what.com","id":4,"username":"whatnot","groups":[],"first_name":"kyo","last_name":"kusanagi"}
