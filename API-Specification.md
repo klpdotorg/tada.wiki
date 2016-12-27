@@ -40,7 +40,9 @@ programme_institution_category = models.ForeignKey(BoundaryType,blank=True, null
 ```
 
 So you would have to pass in `programme_institution_category:1` if that is a Primary School and pass in `programme_institution_category:2` if it is a PreSchool.
+
 --------------------------------------------------
+
 # Initial definitions
 
 The API Endpoints will be classified into 3 parts
