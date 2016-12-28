@@ -41,6 +41,50 @@ programme_institution_category = models.ForeignKey(BoundaryType,blank=True, null
 
 So you would have to pass in `programme_institution_category:1` if that is a Primary School and pass in `programme_institution_category:2` if it is a PreSchool.
 
+## Assessments
+
+`/programmes/id/assessments/id/`
+
+```
+curl -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X GET 'http://localhost:8000/api/v1/programmes/52/assessments/'
+
+{
+    "count": 2,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "active": 2,
+            "double_entry": true,
+            "end_date": "2015-12-30",
+            "id": 229,
+            "name": "Anganwadi Indicator",
+            "programme": 52,
+            "query": "",
+            "start_date": "2014-08-18",
+            "type": 1
+        },
+        {
+            "active": 2,
+            "double_entry": true,
+            "end_date": "2015-12-30",
+            "id": 293,
+            "name": "Anganwadi Indicator Bangalore",
+            "programme": 52,
+            "query": "",
+            "start_date": "2014-08-18",
+            "type": 1
+        }
+    ]
+}
+```
+
+The `type` has the following Integer value mapping:
+```
+ASSESSMENT_TYPE = [(1, 'Institution'), (2, 'Student Group'), (3, 'Student')]
+
+```
+
 --------------------------------------------------
 
 # Initial definitions
