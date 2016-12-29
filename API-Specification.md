@@ -84,6 +84,48 @@ The `type` has the following Integer value mapping:
 ASSESSMENT_TYPE = [(1, 'Institution'), (2, 'Student Group'), (3, 'Student')]
 
 ```
+## Students
+
+`/students/`
+
+- There are two ways to access the students that belong to a studentgroup:
+
+`/institutions/id/studentgroups/id/students/`
+`/studentgroups/id/students/` (Could be deprecated if you're good with the one above)
+
+## StudentGroups
+
+`/institutions/id/studentgroups/`
+
+- To get all the StudentGroups that a Student belongs to, you can do:
+
+`/students/id/studentgroups/`
+
+## StudentGroups <-> Student mapping
+
+- There are two ways to map Students and StudentGroups
+
+`/students/id/studentgroups/id/enrollment/`
+`/studentgroups/id/students/id/enrollment/` (Can be deprecated if you don't require the `/studentgroups/id/students/`)
+
+Whichever endpoint you use, the following json has to be passed in:
+```json
+{"active":"1","academic":102,"student":2294002,"student_group":3480962}
+```
+
+Both the `student` and `student_group` values are required in the json explicitly. The ids mentioned in the URL are not considered.
+
+```
+curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X POST -d '{"active":"1","academic":102,"student":2294002,"student_group":3480962}' "http://localhost:8000/api/v1/students/2294002/studentgroups/3525154/enrollment/" | python -m json.tool
+{
+    "academic": 102,
+    "active": 1,
+    "id": 2,
+    "student": 2294002,
+    "student_group": 3480962
+}
+```
+
 
 --------------------------------------------------
 
