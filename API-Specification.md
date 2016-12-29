@@ -91,6 +91,7 @@ ASSESSMENT_TYPE = [(1, 'Institution'), (2, 'Student Group'), (3, 'Student')]
 - There are two ways to access the students that belong to a studentgroup:
 
 `/institutions/id/studentgroups/id/students/`
+
 `/studentgroups/id/students/` (Could be deprecated if you're good with the one above)
 
 ## StudentGroups
@@ -106,6 +107,7 @@ ASSESSMENT_TYPE = [(1, 'Institution'), (2, 'Student Group'), (3, 'Student')]
 - There are two ways to map Students and StudentGroups
 
 `/students/id/studentgroups/id/enrollment/`
+
 `/studentgroups/id/students/id/enrollment/` (Can be deprecated if you don't require the `/studentgroups/id/students/`)
 
 Whichever endpoint you use, the following json has to be passed in:
