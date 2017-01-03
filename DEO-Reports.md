@@ -17,4 +17,4 @@ Captures per DEO User:
 * Assessment 2 - Number of Answers Correct, Answers Incorrect, Answers Verified, Answers Rectified (4 cols)
 * Assessment 3 - Number of Answers Correct, Answers Incorrect, Answers Verified, Answers Rectified (4 cols)
 
-Please find the report 1 that was being generated from the audit log and then the report 2 that serves as a summary, that was using data from report 1.
+Please find the [Report 1](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/sample_report.csv) that was being generated from the audit log and then the [Report 2](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/summary_file.csv) that serves as a summary, that was using data from report 1.
