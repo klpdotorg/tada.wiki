@@ -12,7 +12,8 @@ Captures per DEO User:
 * Number of Preschool students Created, Updated, Deleted (3 cols)
 * Number of Primary School teachers Created, Updated, Deleted (3 cols)
 * Number of Preschool teachers Created, Updated, Deleted (3 cols)
-* Suppose there were 3 ongoing assessment entries:
+
+Suppose there were 3 ongoing assessment entries:
 * Assessment 1 - Number of Answers Correct (entered by DEO her(/him)self), Answers Incorrect (entered by DEO her(/him)self), Answers Verified (for another DEO during double entry), Answers Rectified (for another DEO during double entry) (4 cols)
 * Assessment 2 - Number of Answers Correct, Answers Incorrect, Answers Verified, Answers Rectified (4 cols)
 * Assessment 3 - Number of Answers Correct, Answers Incorrect, Answers Verified, Answers Rectified (4 cols)
