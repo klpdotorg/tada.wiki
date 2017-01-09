@@ -1,5 +1,15 @@
 This page will document the current data model / DB structure and note the changes which we will eventualy do for the new app. The transformations are listed table by table
 
+### List of Status Values
+`0 - Deleted`
+`(1, 'Inactive'),`
+`(2, 'Active'), # 0,1,2 are statuses common to all models`
+`(3, 'Promoted'),`
+`(4, 'Promotion Failed'),`
+`(5, 'Passed Out'),`
+`(6, 'Detained'), # 3,4,5,6 are student/student-studentgroup statuses`
+`(7, 'Completed') # Used to indicate program status.`
+
 ### Full History Table
   - Table Name - fullhistory_fullhistory
   - Number of rows - 3.08M (as on 26th Feb 2015)
