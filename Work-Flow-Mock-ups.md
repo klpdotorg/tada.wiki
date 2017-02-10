@@ -86,10 +86,9 @@ You can get to this screen by clicking on the Questions button for any selected 
 This screen is the assessment entry screen and closely follows the thoughtworks guideline for the same. The boundary navigation being collapsible will be most applicable here. Details of students on hover over the ID/Name and the validation alerts have been indicated. Occasionally students are added through this screen and single Add student modal has been mocked up over this screen. On adding the student, the student name should get added to the list ordered by name as would be on the data collection sheet
 
 ![Assessment Entry - Student Type](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AssessmentEntry.jpg)
+![Add Student](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AssessmentAddStudent.jpg)
 ![Assessment Entry - Class Type](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AssessmentEntryClass.jpg)
 ![Assessment Entry - School Type](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AssessmentEntrySchool.jpg)
-
-![Add Student](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/DEO_AssessmentAddStudent.jpg)
 
 # Worflow: Admin Toolbar - Add Root Boundary
 ## Role: Admin
@@ -109,7 +108,9 @@ This starts with a list and on adding the User, the list gets refreshed. Not sur
 # Worflow: Admin Toolbar - Map Assessments
 ## Role: Admin
 This is currently being done from the backend. Wondering if it can be done from the Admin interface. If we have class and assessment type info against the assessment, this command should be able to determine the class id to use for mapping, from the school id provided. This is an improvement over the current workflow and saves the admin from running a query for class ids.
-![Map Assessments](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_MapAssessments.jpg)
+![Map Student Assessments](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_MapAssessmentsStudent.jpg)
+![Map Class Assessments](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_MapAssessmentsClass.jpg)
+![Map School Assessments](https://github.com/klpdotorg/tada_ui/blob/master/workflow_mockups/Admin_MapAssessments.jpg)
 
 # Worflow: Admin Toolbar -Activate/Deactivate Entities
 ## Role: Admin
