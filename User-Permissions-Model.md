@@ -13,6 +13,9 @@
     - Assessments -> Questions (only Admin can have these)
     - Assessments -> Answers (Admin, DEE, DEO can be given permissions to add answers)
 
+### Quick Cautionary Note    
+A DEO / DEE/ Admin can edit an answer, only if they have permission both to the institution and the assessment that is mapped to the institution.
+
 ## Roles
   - Admin [All Perms everywhere, can create users, Can add questions to assessments]
   - DEE (Data Entry Executive) [Can assign permissions to those entities below his hierarchy]
