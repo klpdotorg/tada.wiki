@@ -18,7 +18,7 @@
 * Read
 * Write (assumes edit and delete capability)
 
-CURRENT IMPLEMENTATION OF PERMISSIONS:
+# CURRENT IMPLEMENTATION OF PERMISSIONS:
 
 By default, all endpoints (except the ones that we'll list shortly) are allowed the following permissions:
 
