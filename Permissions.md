@@ -38,7 +38,10 @@ Now, the following entities have specific permissions apart from the ones above.
  - Action is allowed if the user has `crud_student_class_staff` permission on the `institution` under which this is going to be created.
 
 3. Assessments
- * This is only going to come into picture when we start working with the answers endpoint.
+ - Assessment creation, updation and deletion are only allowed for superusers / admins. The assessment permission really applies to the DEOs doing data entry (creation of answers).
+ - AnswerStudent, AnswerInstitution, AnswerStudentGroup
+  * For POST, PATCH, PUT, DELETE:
+   - Allowed if the user has `crud_answers` permission on the `assessment` under which this is going to be created.
 
 ## Who can assign permissions?
 1. A superuser
