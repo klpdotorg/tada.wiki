@@ -30,9 +30,9 @@ Now, the following entities have specific permissions apart from the ones above.
 
 1. Institution.
  * For PATCH, PUT and DELETE:
-  - Allowed if the user has `change_institution` permission on the specific `institution` object.
+     * Allowed if the user has `change_institution` permission on the specific `institution` object.
  * For POST:
-  - Allowed if the user has `add_institution` permission on the `boundary` under which this is going to be created.
+     * Allowed if the user has `add_institution` permission on the `boundary` under which this is going to be created.
 
 2. StudentGroup, Staff and Student.
  - Action is allowed if the user has `crud_student_class_staff` permission on the `institution` under which this is going to be created.
@@ -41,7 +41,7 @@ Now, the following entities have specific permissions apart from the ones above.
  - Assessment creation, updation and deletion are only allowed for superusers / admins. The assessment permission really applies to the DEOs doing data entry (creation of answers).
  - AnswerStudent, AnswerInstitution, AnswerStudentGroup
   * For POST, PATCH, PUT, DELETE:
-   - Allowed if the user has `crud_answers` permission on the `assessment` under which this is going to be created.
+      * Allowed if the user has `crud_answers` permission on the `assessment` under which this is going to be created.
 
 ## Who can assign permissions?
 1. A superuser
