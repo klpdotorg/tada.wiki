@@ -66,7 +66,7 @@ curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3
  - A `add_institution` permission will be assigned to that user on all the `clusters` coming under that `boundary`. If the `boundary_id` is that of a cluster, then only that cluster.
 
 3. If you specify a 'assessment_id`:
- - A `change_assessment` permission is assigned to that user on that `assessment`. However, this is only coming into picture when we work with answers.
+ - A `crud_answers` permission is assigned to that user on that `assessment`. Which essentially means that User can do data entry for that assessment.
 
 ## How can I unassign permissions?
  ```
