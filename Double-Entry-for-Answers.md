@@ -23,3 +23,34 @@ Currently the Double Entry is supported for answers. Double entry ensures that t
 
   5. **Error handling in the API**
      There needs to be agreement between the API and front-end about how to handle errors in the double entry. We explicitly decided that state should not be maintained in the backend due to network errors.
+
+
+CURRENT IMPLEMENTATION
+======================
+
+The endpoints are:
+
+1. For Students:
+`http://localhost:8000/api/v1/programmes/id/assessments/id/students/id/answers/'`
+
+2. For Studentgroups:
+`http://localhost:8000/api/v1/programmes/id/assessments/id/studentgroups/id/answers/'`
+
+3. For Institutions:
+`http://localhost:8000/api/v1/programmes/id/assessments/id/institutions/id/answers/'`
+
+For entering answers, here is an example API call:
+
+```
+curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X POST -d '[{"answer_score":"1111","answer_grade":"delete_me","active":2,"question":7061,"student":107316},{"answer_score":"2222","answer_grade":"delete_me_now","active":2,"question":3833,"student":107316}]' 'http://localhost:8000/api/v1/programmes/64/assessments/314/students/107316/answers/'
+```
+
+For patching answers:
+
+```
+curl -H "Content-Type:application/json" -H "Authorization: Token ee71aefc7dd21a3e6e88e0142b1da6a0db298cf8" -X PATCH -d '{"answer_score":"2222","answer_grade":"delete_me_now_forever","active":2,"question":3833,"student":107316}' 'http://localhost:8000/api/v1/programmes/64/assessments/314/students/107316/answers/24153185/'
+```
+
+While doing a POST request, the `doube_entry` field on the Answer records being created will be set to 1. (So the value of 1 means that 1 person has entered the answer)
+
+Whenever a PATCH request is done, the `double_entry` field on the corresponding Answer record is set to 2. (So the value of 2 means that 2 people have entered the answer)
