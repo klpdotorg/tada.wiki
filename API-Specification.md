@@ -84,6 +84,26 @@ The `type` has the following Integer value mapping:
 ASSESSMENT_TYPE = [(1, 'Institution'), (2, 'Student Group'), (3, 'Student')]
 
 ```
+
+## Assessment StudentGroup Mapping
+'/assessmentstudentgroupmap/'
+
+-To create the mapping pass one or more comma separated boundary ids or institution ids, along with one or more assessment ids and student groups in a POST request
+e.g.
+```
+assessmentstudentgroupmap/?assessmentid=65,66&boundaryid=586&studentgroup=7
+```
+
+### Assessment Institution Mapping
+'/assessmentinstitutionmap/'
+
+-To create the mapping pass one or more comma separated boundary ids or institution ids, along with one or more assessment ids in a POST request
+e.g.
+```
+assessmentinstitutionmap/?assessmentid=65,66&institutionid=1804
+```
+
+
 ## Students
 
 `/students/`
